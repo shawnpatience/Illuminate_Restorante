@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Place — Delta, BC</title>
+  <meta name="description" content="Our Place. Fine dining in Vancouver, BC. Reserve your table tonight." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══ NAVBAR ══ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">Our Place</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-right" id="nav-right">
+        <ul class="nav-links">
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#visit">Visit</a></li>
+        </ul>
+        <a href="#reserve" class="nav-book">Book Now</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══ HERO ══ -->
+  <section id="hero" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-eyebrow">Vancouver, BC</span>
+      <h1 class="hero-title">Our Place</h1>
+      <p class="hero-tagline">Every table. The best table.</p>
+      <a href="#reserve" class="btn-gold hero-cta">Reserve a Table</a>
+    </div>
+    <a href="#story" class="hero-scroll" aria-label="Scroll down">
+      <svg width="14" height="22" viewBox="0 0 14 22" fill="none">
+        <line x1="7" y1="0" x2="7" y2="16" stroke="currentColor" stroke-width="1"/>
+        <polyline points="1,10 7,18 13,10" stroke="currentColor" stroke-width="1" fill="none"/>
+      </svg>
+    </a>
+  </section>
+
+  <!-- ══ STORY ══ -->
+  <section id="story" class="story">
+    <div class="story-img">
+      <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=80" alt="Intimate dining at Our Place" loading="lazy" />
+    </div>
+    <div class="story-text reveal">
+      <span class="eyebrow">Our philosophy</span>
+      <h2>Honest.<br>Seasonal.<br>Ours.</h2>
+      <p>No theatrics. No gimmicks. Beautiful ingredients, cooked with care, served by people who mean it.</p>
+      <a href="#reserve" class="link-gold">Book your evening &rarr;</a>
+    </div>
+  </section>
+
+  <!-- ══ MENU ══ -->
+  <section id="menu" class="menu-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow eyebrow--gold">The menu</span>
+        <h2>What's on tonight</h2>
+      </div>
+
+      <div class="menu-tabs reveal">
+        <button class="tab active" data-tab="starters">Starters</button>
+        <button class="tab" data-tab="mains">Mains</button>
+        <button class="tab" data-tab="desserts">Desserts</button>
+        <button class="tab" data-tab="drinks">Drinks</button>
+      </div>
+
+      <!-- Starters -->
+      <div class="menu-pane active" id="pane-starters">
+        <div class="dish-grid">
+          <div class="dish-card reveal">
+            <div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80')"></div>
+            <div class="dish-body">
+              <h4>Sourdough &amp; House Butter</h4>
+              <p>Whipped cultured butter, flaked sea salt</p>
+              <span class="dish-price">CA$85</span>
+            </div>
+          </div>
+          <div class="dish-card reveal">
+            <div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80')"></div>
+            <div class="dish-body">
+              <h4>Tuna Tartare</h4>
+              <p>Avocado, sesame, crispy wonton</p>
+              <span class="dish-price">CA$165</span>
+            </div>
+          </div>
+          <div class="dish-card reveal">
+            <div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=600&q=80')"></div>
+            <div class="dish-body">
+              <h4>Burrata</h4>
+              <p>Heirloom tomato, basil oil, aged balsamic</p>
+              <span class="dish-price">CA$145</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mains -->
+      <div class="menu-pane" id="pane-mains">
+        <div class="dish-grid">
+          <div class="dish-card reveal">
+            <div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=600&q=80')"></div>
+            <div class="dish-body">
+              <h4>300g Ribeye</h4>
+              <p>Bone marrow butter, truffle jus, roasted garlic</p>
+              <span class="dish-price">CA$395</span>
+            </div>
+          </div>
+          <div class="dish-card reveal">
+            <div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=600&q=80')"></div>
+            <div class="dish-body">
+              <h4>Handmade Pappardelle</h4>
+              <p>Slow-braised oxtail, gremolata, parmigiano</p>
+              <span class="dish-price">CA$245</span>
+            </div>
+          </div>
+          <div class="dish-card reveal">
+            <div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1519984388953-d2406bc725e1?auto=format&fit=crop&w=600&q=80')"></div>
+            <div class="dish-body">
+              <h4>Seared Kingklip</h4>
+              <p>Cauliflower purée, capers, brown butter</p>
+              <span class="dish-price">CA$285</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Desserts -->
+      <div class="menu-pane" id="pane-desserts">
+        <div class="dish-grid">
+          <div class="dish-card reveal">
+            <div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=600&q=80')"></div>
+            <div class="dish-body">
+              <h4>Dark Chocolate Fondant</h4>
+              <p>Salted caramel, vanilla crème fraîche</p>
+              <span class="dish-price">CA$125</span>
+            </div>
+          </div>
+          <div class="dish-card reveal">
+            <div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=600&q=80')"></div>
+            <div class="dish-body">
+              <h4>Crème Brûlée</h4>
+              <p>Classic vanilla, seasonal berries</p>
+              <span class="dish-price">CA$95</span>
+            </div>
+          </div>
+          <div class="dish-card reveal">
+            <div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1452195100486-9cc7a1b31f7e?auto=format&fit=crop&w=600&q=80')"></div>
+            <div class="dish-body">
+              <h4>Cheese Board</h4>
+              <p>Three seasonal cheeses, quince, seed crackers</p>
+              <span class="dish-price">CA$145</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Drinks -->
+      <div class="menu-pane" id="pane-drinks">
+        <div class="dish-grid">
+          <div class="dish-card reveal">
+            <div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=600&q=80')"></div>
+            <div class="dish-body">
+              <h4>House Signature</h4>
+              <p>Ask your server — changes with the season</p>
+              <span class="dish-price">CA$115</span>
+            </div>
+          </div>
+          <div class="dish-card reveal">
+            <div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1474722883778-792e7990302f?auto=format&fit=crop&w=600&q=80')"></div>
+            <div class="dish-body">
+              <h4>Wine Pairing</h4>
+              <p>4-course curated Cape wines</p>
+              <span class="dish-price">CA$395</span>
+            </div>
+          </div>
+          <div class="dish-card reveal">
+            <div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=600&q=80')"></div>
+            <div class="dish-body">
+              <h4>Non-Alcoholic Pairing</h4>
+              <p>House-crafted juices &amp; ferments</p>
+              <span class="dish-price">CA$245</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ RESERVE ══ -->
+  <section id="reserve" class="reserve-section">
+    <div class="reserve-bg"></div>
+    <div class="reserve-overlay"></div>
+    <div class="container reserve-inner">
+      <div class="reserve-header reveal">
+        <span class="eyebrow eyebrow--gold">Reservations</span>
+        <h2>Your table is waiting.</h2>
+        <p>Open Wednesday through Sunday, from 6pm.</p>
+      </div>
+
+      <div class="booking-card" id="booking-card">
+
+        <!-- Form -->
+        <form class="booking-form" id="booking-form">
+          <div class="form-row form-2">
+            <div class="form-group">
+              <label for="b-date">Date</label>
+              <input type="date" id="b-date" name="date" required />
+            </div>
+            <div class="form-group">
+              <label for="b-time">Time</label>
+              <select id="b-time" name="time" required>
+                <option value="" disabled selected>Select</option>
+                <option>18:00</option>
+                <option>18:30</option>
+                <option>19:00</option>
+                <option>19:30</option>
+                <option>20:00</option>
+                <option>20:30</option>
+                <option>21:00</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="b-guests">Guests</label>
+            <select id="b-guests" name="guests" required>
+              <option value="" disabled selected>How many?</option>
+              <option value="1">1 guest</option>
+              <option value="2">2 guests</option>
+              <option value="3">3 guests</option>
+              <option value="4">4 guests</option>
+              <option value="5">5 guests</option>
+              <option value="6">6 guests</option>
+              <option value="7+">7+ (we'll call you)</option>
+            </select>
+          </div>
+          <div class="form-row form-2">
+            <div class="form-group">
+              <label for="b-first">First name</label>
+              <input type="text" id="b-first" name="first_name" autocomplete="given-name" required />
+            </div>
+            <div class="form-group">
+              <label for="b-last">Last name</label>
+              <input type="text" id="b-last" name="last_name" autocomplete="family-name" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="b-email">Email</label>
+            <input type="email" id="b-email" name="email" autocomplete="email" required />
+          </div>
+          <div class="form-group">
+            <label for="b-phone">Phone</label>
+            <input type="tel" id="b-phone" name="phone" autocomplete="tel" />
+          </div>
+          <div class="form-group">
+            <label for="b-notes">Special requests <span class="optional">optional</span></label>
+            <textarea id="b-notes" name="requests" rows="3" placeholder="Allergies, occasions, preferences…"></textarea>
+          </div>
+          <button type="submit" class="btn-gold btn-confirm">Confirm Reservation</button>
+          <p class="form-note">Confirmation within 2 hours.</p>
+        </form>
+
+        <!-- Success state -->
+        <div class="booking-success hidden" id="booking-success">
+          <div class="success-check">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+              <circle cx="24" cy="24" r="23" stroke="currentColor" stroke-width="1"/>
+              <polyline points="14,24 21,31 34,17" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>You're booked.</h3>
+          <p id="success-msg">We'll see you soon.</p>
+          <button class="link-gold" id="reset-btn">Make another reservation &rarr;</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ VISIT ══ -->
+  <section id="visit" class="visit-section">
+    <div class="container visit-inner">
+      <div class="visit-info reveal">
+        <span class="eyebrow">Find us</span>
+        <h2>Our Place</h2>
+        <address>
+          <p>125-1077 56 St</p>
+          <p>Delta, BC V4L 2A2</p>
+          <p>Canada</p>
+        </address>
+        <div class="hours">
+          <div class="hours-row">
+            <span>Wed &ndash; Fri</span>
+            <span>6pm &ndash; 10pm</span>
+          </div>
+          <div class="hours-row">
+            <span>Sat &ndash; Sun</span>
+            <span>12pm &ndash; 10pm</span>
+          </div>
+          <div class="hours-row hours-row--closed">
+            <span>Mon &ndash; Tue</span>
+            <span>Closed</span>
+          </div>
+        </div>
+        <div class="visit-contact">
+          <a href="tel:+27215550182">+27 21 555 0182</a>
+          <a href="mailto:booking@ourplace.ca">booking@ourplace.ca</a>
+        </div>
+        <a href="#reserve" class="btn-gold btn-visit-book">Reserve a Table</a>
+      </div>
+      <div class="visit-map reveal">
+        <iframe
+          src="https://www.openstreetmap.org/export/embed.html?bbox=-123.110%2C48.990%2C-123.050%2C49.030&layer=mapnik&marker=49.007%2C-123.070"
+          title="Our Place location — Delta, BC, Canada"
+          loading="lazy"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#hero" class="footer-logo">Our Place</a>
+      <p class="footer-copy">&copy; 2026 Our Place &middot; Delta, BC, Canada</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+        </a>
+        <a href="#" aria-label="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
