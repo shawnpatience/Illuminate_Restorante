@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Our Place — Delta, BC</title>
-  <meta name="description" content="Our Place. Fine dining in Vancouver, BC. Reserve your table tonight." />
+  <title>Illuminaté Restorante — Delta, BC</title>
+  <meta name="description" content="Illuminate Restorante. Fine dining in Tsawwassen, BC. Reserve your table tonight." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
@@ -15,12 +15,15 @@
   <!-- ══ NAVBAR ══ -->
   <nav id="navbar">
     <div class="nav-inner">
-      <a href="#hero" class="nav-logo">Our Place</a>
+      <a href="#hero" class="nav-logo">
+        <img src="Iluminate Restorante logo.png" alt="Illuminate Restorante" class="logo-img" />
+      </a>
       <button class="nav-toggle" id="nav-toggle" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
       <div class="nav-right" id="nav-right">
         <ul class="nav-links">
+          <li><a href="#chef">Our Chef</a></li>
           <li><a href="#menu">Menu</a></li>
           <li><a href="#visit">Visit</a></li>
         </ul>
@@ -33,8 +36,8 @@
   <section id="hero" class="hero">
     <div class="hero-overlay"></div>
     <div class="hero-content">
-      <span class="hero-eyebrow">Vancouver, BC</span>
-      <h1 class="hero-title">Our Place</h1>
+      <span class="hero-eyebrow">Tsawwassen, BC</span>
+      <h1 class="hero-title">Illuminat&eacute;<br>Restorante</h1>
       <p class="hero-tagline">Every table. The best table.</p>
       <a href="#reserve" class="btn-gold hero-cta">Reserve a Table</a>
     </div>
@@ -49,13 +52,27 @@
   <!-- ══ STORY ══ -->
   <section id="story" class="story">
     <div class="story-img">
-      <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=80" alt="Intimate dining at Our Place" loading="lazy" />
+      <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=80" alt="Intimate dining at Illuminaté Restorante" loading="lazy" />
     </div>
     <div class="story-text reveal">
       <span class="eyebrow">Our philosophy</span>
       <h2>Honest.<br>Seasonal.<br>Ours.</h2>
       <p>No theatrics. No gimmicks. Beautiful ingredients, cooked with care, served by people who mean it.</p>
       <a href="#reserve" class="link-gold">Book your evening &rarr;</a>
+    </div>
+  </section>
+
+  <!-- ══ OUR CHEF ══ -->
+  <section id="chef" class="chef-section">
+    <div class="chef-text reveal">
+      <span class="eyebrow">In the kitchen</span>
+      <h2>Chef Roland</h2>
+      <p>Chef Roland grew up in Sweden on a family farm and is no stranger to the flavourful foods from careful harvesting. His Tuscany-style cooking arises from training and experience at the French Culinary Institute in New York.</p>
+      <p>Chef Roland pushes the boundaries of Italian gastronomy and offers innovative dishes to delight your palate — Italian cuisine with a West Coast flair. Join his well-earned following for a fine dining experience.</p>
+      <a href="#reserve" class="btn-gold">Reserve a Table</a>
+    </div>
+    <div class="chef-img">
+      <img src="Chef Roland.png" alt="Chef Roland" loading="lazy" />
     </div>
   </section>
 
@@ -154,7 +171,7 @@
             </div>
           </div>
           <div class="dish-card reveal">
-            <div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1452195100486-9cc7a1b31f7e?auto=format&fit=crop&w=600&q=80')"></div>
+            <div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1640323391688-26f3cf082e30?auto=format&fit=crop&w=600&q=80')"></div>
             <div class="dish-body">
               <h4>Cheese Board</h4>
               <p>Three seasonal cheeses, quince, seed crackers</p>
@@ -291,7 +308,7 @@
     <div class="container visit-inner">
       <div class="visit-info reveal">
         <span class="eyebrow">Find us</span>
-        <h2>Our Place</h2>
+        <h2>Illuminat&eacute; Restorante</h2>
         <address>
           <p>125-1077 56 St</p>
           <p>Delta, BC V4L 2A2</p>
@@ -299,12 +316,8 @@
         </address>
         <div class="hours">
           <div class="hours-row">
-            <span>Wed &ndash; Fri</span>
-            <span>6pm &ndash; 10pm</span>
-          </div>
-          <div class="hours-row">
-            <span>Sat &ndash; Sun</span>
-            <span>12pm &ndash; 10pm</span>
+            <span>Wed &ndash; Sun</span>
+            <span>4:00pm &ndash; 10:00pm</span>
           </div>
           <div class="hours-row hours-row--closed">
             <span>Mon &ndash; Tue</span>
@@ -312,7 +325,7 @@
           </div>
         </div>
         <div class="visit-contact">
-          <a href="tel:+27215550182">+27 21 555 0182</a>
+          <a href="tel:+16049435900">+1 604-943-5900</a>
           <a href="mailto:booking@ourplace.ca">booking@ourplace.ca</a>
         </div>
         <a href="#reserve" class="btn-gold btn-visit-book">Reserve a Table</a>
@@ -320,7 +333,7 @@
       <div class="visit-map reveal">
         <iframe
           src="https://www.openstreetmap.org/export/embed.html?bbox=-123.110%2C48.990%2C-123.050%2C49.030&layer=mapnik&marker=49.007%2C-123.070"
-          title="Our Place location — Delta, BC, Canada"
+          title="Illuminaté Restorante — Delta, BC, Canada"
           loading="lazy"
           allowfullscreen>
         </iframe>
@@ -331,8 +344,10 @@
   <!-- ══ FOOTER ══ -->
   <footer class="footer">
     <div class="container footer-inner">
-      <a href="#hero" class="footer-logo">Our Place</a>
-      <p class="footer-copy">&copy; 2026 Our Place &middot; Delta, BC, Canada</p>
+      <a href="#hero" class="footer-logo">
+        <img src="Iluminate Restorante logo.png" alt="Illuminate Restorante" class="logo-img logo-img--footer" />
+      </a>
+      <p class="footer-copy">&copy; 2026 Illuminat&eacute; Restorante &middot; Delta, BC, Canada</p>
       <div class="footer-social">
         <a href="#" aria-label="Instagram">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">

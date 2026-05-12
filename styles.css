@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════
-   Our Place — styles.css
+   Illuminaté Restorante — styles.css
    Mood: dark, warm, candlelit fine-dining
 ═══════════════════════════════════════════ */
 
@@ -131,15 +131,25 @@ h2 {
 }
 
 .nav-logo {
-  font-family: var(--serif);
-  font-size: 1.5rem;
-  font-weight: 400;
-  font-style: italic;
-  color: var(--cream);
-  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
   transition: opacity 0.2s;
 }
-.nav-logo:hover { opacity: 0.75; }
+.nav-logo:hover { opacity: 0.82; }
+
+/* Logo image — mix-blend-mode removes dark background on dark surfaces */
+.logo-img {
+  height: 52px;
+  width: auto;
+  display: block;
+  mix-blend-mode: screen;
+  filter: contrast(1.2) brightness(1.25);
+}
+.logo-img--footer {
+  height: 44px;
+  opacity: 0.75;
+}
+.footer-logo:hover .logo-img--footer { opacity: 1; }
 
 .nav-right {
   display: flex;
@@ -328,6 +338,49 @@ h2 {
   max-width: 38ch;
   margin-bottom: 2.25rem;
 }
+
+/* ══════════════════════════════════════════
+   OUR CHEF
+══════════════════════════════════════════ */
+.chef-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 600px;
+  border-top: 1px solid var(--border);
+}
+
+.chef-text {
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(48px, 8vw, 100px) clamp(40px, 7vw, 88px);
+  gap: 0;
+}
+.chef-text h2 { margin-bottom: 1.5rem; }
+.chef-text p {
+  font-size: 0.97rem;
+  color: var(--muted);
+  line-height: 1.85;
+  max-width: 44ch;
+  margin-bottom: 1rem;
+}
+.chef-text p:last-of-type { margin-bottom: 2.25rem; }
+.chef-text .btn-gold { align-self: flex-start; }
+
+.chef-img {
+  position: relative;
+  overflow: hidden;
+  background: var(--bg-2);
+}
+.chef-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transition: transform 0.8s var(--ease);
+}
+.chef-section:hover .chef-img img { transform: scale(1.03); }
 
 /* ══════════════════════════════════════════
    MENU
@@ -726,13 +779,10 @@ address { margin-bottom: 2rem; }
 }
 
 .footer-logo {
-  font-family: var(--serif);
-  font-size: 1.1rem;
-  font-style: italic;
-  color: rgba(237, 232, 223, 0.55);
-  transition: color 0.2s;
+  display: flex;
+  align-items: center;
+  transition: opacity 0.2s;
 }
-.footer-logo:hover { color: var(--cream); }
 
 .footer-copy {
   font-size: 0.72rem;
@@ -778,6 +828,16 @@ address { margin-bottom: 2rem; }
   .story {
     grid-template-columns: 1fr;
     min-height: auto;
+  }
+
+  /* Chef */
+  .chef-section {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+  .chef-img {
+    height: 420px;
+    order: -1;
   }
   .story-img { height: 360px; }
   .story-text { padding: clamp(40px, 7vw, 64px) var(--gutter); }
